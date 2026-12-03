@@ -1,6 +1,25 @@
 {
   "topics": [
     {
+      "id": 172,
+      "title": "I suggest collectively referring to protocols such as \"KCC20\" as \"Super Covenant.\"",
+      "slug": "i-suggest-collectively-referring-to-protocols-such-as-kcc20",
+      "url": "https://kas-smiths.org/t/i-suggest-collectively-referring-to-protocols-such-as-kcc20-as-super-covenant/172",
+      "summary": "Summary unavailable at this time.",
+      "what_happened": "Summary unavailable at this time.",
+      "why_it_matters": null,
+      "whats_next": null,
+      "category": "Community",
+      "model": "none",
+      "posts_count": 3,
+      "views": 26,
+      "is_hot": false,
+      "iso_date": "2026-12-03T14:08:01.803110+00:00",
+      "updated_at": "Dec 03, 2026 14:08 UTC",
+      "last_updated_date": "2026-12-03",
+      "history": []
+    },
+    {
       "id": 177,
       "title": "Static addresses for parallel dynamic dispatch",
       "slug": "static-addresses-for-parallel-dynamic-dispatch",
@@ -12,30 +31,11 @@
       "category": "Community",
       "model": "none",
       "posts_count": 3,
-      "views": 23,
+      "views": 30,
       "is_hot": false,
-      "iso_date": "2026-12-02T09:46:02.106445+00:00",
-      "updated_at": "Dec 02, 2026 09:46 UTC",
-      "last_updated_date": "2026-12-02",
-      "history": []
-    },
-    {
-      "id": 172,
-      "title": "I suggest collectively referring to protocols such as \"KCC20\" as \"Super Covenant.\"",
-      "slug": "i-suggest-collectively-referring-to-protocols-such-as-kcc20",
-      "url": "https://kas-smiths.org/t/i-suggest-collectively-referring-to-protocols-such-as-kcc20-as-super-covenant/172",
-      "summary": "Summary unavailable at this time.",
-      "what_happened": "Summary unavailable at this time.",
-      "why_it_matters": null,
-      "whats_next": null,
-      "category": "Community",
-      "model": "none",
-      "posts_count": 2,
-      "views": 19,
-      "is_hot": false,
-      "iso_date": "2026-12-02T09:46:07.367726+00:00",
-      "updated_at": "Dec 02, 2026 09:46 UTC",
-      "last_updated_date": "2026-12-02",
+      "iso_date": "2026-12-03T14:08:07.075577+00:00",
+      "updated_at": "Dec 03, 2026 14:08 UTC",
+      "last_updated_date": "2026-12-03",
       "history": []
     },
     {
@@ -50,11 +50,11 @@
       "category": "Community",
       "model": "none",
       "posts_count": 2,
-      "views": 12,
+      "views": 13,
       "is_hot": false,
-      "iso_date": "2026-12-02T09:46:12.607172+00:00",
-      "updated_at": "Dec 02, 2026 09:46 UTC",
-      "last_updated_date": "2026-12-02",
+      "iso_date": "2026-12-03T14:08:12.249322+00:00",
+      "updated_at": "Dec 03, 2026 14:08 UTC",
+      "last_updated_date": "2026-12-03",
       "history": []
     },
     {
@@ -69,11 +69,11 @@
       "category": "Community",
       "model": "none",
       "posts_count": 3,
-      "views": 55,
+      "views": 59,
       "is_hot": false,
-      "iso_date": "2026-12-02T09:46:17.825073+00:00",
-      "updated_at": "Dec 02, 2026 09:46 UTC",
-      "last_updated_date": "2026-12-02",
+      "iso_date": "2026-12-03T14:08:17.429557+00:00",
+      "updated_at": "Dec 03, 2026 14:08 UTC",
+      "last_updated_date": "2026-12-03",
       "history": []
     },
     {
@@ -88,11 +88,11 @@
       "category": "Community",
       "model": "none",
       "posts_count": 1,
-      "views": 20,
+      "views": 22,
       "is_hot": false,
-      "iso_date": "2026-12-02T09:46:23.055335+00:00",
-      "updated_at": "Dec 02, 2026 09:46 UTC",
-      "last_updated_date": "2026-12-02",
+      "iso_date": "2026-12-03T14:08:22.551958+00:00",
+      "updated_at": "Dec 03, 2026 14:08 UTC",
+      "last_updated_date": "2026-12-03",
       "history": []
     },
     {
@@ -109,9 +109,9 @@
       "posts_count": 1,
       "views": 16,
       "is_hot": false,
-      "iso_date": "2026-12-02T09:46:28.297759+00:00",
-      "updated_at": "Dec 02, 2026 09:46 UTC",
-      "last_updated_date": "2026-12-02",
+      "iso_date": "2026-12-03T14:08:27.703327+00:00",
+      "updated_at": "Dec 03, 2026 14:08 UTC",
+      "last_updated_date": "2026-12-03",
       "history": []
     },
     {
@@ -128,9 +128,9 @@
       "posts_count": 1,
       "views": 18,
       "is_hot": false,
-      "iso_date": "2026-12-02T09:46:33.534512+00:00",
-      "updated_at": "Dec 02, 2026 09:46 UTC",
-      "last_updated_date": "2026-12-02",
+      "iso_date": "2026-12-03T14:08:32.966219+00:00",
+      "updated_at": "Dec 03, 2026 14:08 UTC",
+      "last_updated_date": "2026-12-03",
       "history": []
     },
     {
@@ -147,9 +147,9 @@
       "posts_count": 2,
       "views": 22,
       "is_hot": false,
-      "iso_date": "2026-12-02T09:46:38.791163+00:00",
-      "updated_at": "Dec 02, 2026 09:46 UTC",
-      "last_updated_date": "2026-12-02",
+      "iso_date": "2026-12-03T14:08:38.241289+00:00",
+      "updated_at": "Dec 03, 2026 14:08 UTC",
+      "last_updated_date": "2026-12-03",
       "history": []
     },
     {
@@ -166,9 +166,9 @@
       "posts_count": 2,
       "views": 36,
       "is_hot": false,
-      "iso_date": "2026-12-02T09:46:44.060552+00:00",
-      "updated_at": "Dec 02, 2026 09:46 UTC",
-      "last_updated_date": "2026-12-02",
+      "iso_date": "2026-12-03T14:08:43.431637+00:00",
+      "updated_at": "Dec 03, 2026 14:08 UTC",
+      "last_updated_date": "2026-12-03",
       "history": []
     },
     {
@@ -183,11 +183,11 @@
       "category": "Community",
       "model": "none",
       "posts_count": 2,
-      "views": 53,
+      "views": 54,
       "is_hot": false,
-      "iso_date": "2026-12-02T09:46:49.321923+00:00",
-      "updated_at": "Dec 02, 2026 09:46 UTC",
-      "last_updated_date": "2026-12-02",
+      "iso_date": "2026-12-03T14:08:48.571030+00:00",
+      "updated_at": "Dec 03, 2026 14:08 UTC",
+      "last_updated_date": "2026-12-03",
       "history": []
     },
     {
