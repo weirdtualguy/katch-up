@@ -10,70 +10,70 @@
             <link>https://kas-smiths.org/t/static-addresses-for-parallel-dynamic-dispatch/177</link>
             <description>Summary unavailable at this time.</description>
             <guid isPermaLink="true">https://kas-smiths.org/t/static-addresses-for-parallel-dynamic-dispatch/177</guid>
-            <pubDate>Tue, 08 Dec 2026 05:54:43 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 17:27:28 +0000</pubDate>
         </item>
         <item>
             <title>Kaspa Browser: web apps whose data lives in their own lane (testnet-10, open for review)</title>
             <link>https://kas-smiths.org/t/kaspa-browser-web-apps-whose-data-lives-in-their-own-lane-testnet-10-open-for-review/178</link>
             <description>Summary unavailable at this time.</description>
             <guid isPermaLink="true">https://kas-smiths.org/t/kaspa-browser-web-apps-whose-data-lives-in-their-own-lane-testnet-10-open-for-review/178</guid>
-            <pubDate>Tue, 08 Dec 2026 05:54:49 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 17:27:33 +0000</pubDate>
         </item>
         <item>
             <title>I suggest collectively referring to protocols such as &quot;KCC20&quot; as &quot;Super Covenant.&quot;</title>
             <link>https://kas-smiths.org/t/i-suggest-collectively-referring-to-protocols-such-as-kcc20-as-super-covenant/172</link>
             <description>Summary unavailable at this time.</description>
             <guid isPermaLink="true">https://kas-smiths.org/t/i-suggest-collectively-referring-to-protocols-such-as-kcc20-as-super-covenant/172</guid>
-            <pubDate>Tue, 08 Dec 2026 05:54:54 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 17:27:38 +0000</pubDate>
         </item>
         <item>
             <title>Inter-covenant communication with dynamic dispatch</title>
             <link>https://kas-smiths.org/t/inter-covenant-communication-with-dynamic-dispatch/171</link>
             <description>Summary unavailable at this time.</description>
             <guid isPermaLink="true">https://kas-smiths.org/t/inter-covenant-communication-with-dynamic-dispatch/171</guid>
-            <pubDate>Tue, 08 Dec 2026 05:54:59 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 17:28:04 +0000</pubDate>
         </item>
         <item>
             <title>Kaspa covenants can pay miners to execute themselves (CATMA draft)</title>
             <link>https://kas-smiths.org/t/kaspa-covenants-can-pay-miners-to-execute-themselves-catma-draft/173</link>
             <description>Summary unavailable at this time.</description>
             <guid isPermaLink="true">https://kas-smiths.org/t/kaspa-covenants-can-pay-miners-to-execute-themselves-catma-draft/173</guid>
-            <pubDate>Tue, 08 Dec 2026 05:55:04 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 17:28:09 +0000</pubDate>
         </item>
         <item>
             <title>Swaps for AI agents on Kaspa L1</title>
             <link>https://kas-smiths.org/t/swaps-for-ai-agents-on-kaspa-l1/169</link>
             <description>Summary unavailable at this time.</description>
             <guid isPermaLink="true">https://kas-smiths.org/t/swaps-for-ai-agents-on-kaspa-l1/169</guid>
-            <pubDate>Tue, 08 Dec 2026 05:55:10 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 17:28:14 +0000</pubDate>
         </item>
         <item>
             <title>Vprogs and covenant tokens</title>
             <link>https://kas-smiths.org/t/vprogs-and-covenant-tokens/168</link>
             <description>Summary unavailable at this time.</description>
             <guid isPermaLink="true">https://kas-smiths.org/t/vprogs-and-covenant-tokens/168</guid>
-            <pubDate>Tue, 08 Dec 2026 05:55:15 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 17:28:19 +0000</pubDate>
         </item>
         <item>
             <title>Swaps on Kaspa L1: 8 ways to trade KAS and tokens</title>
             <link>https://kas-smiths.org/t/swaps-on-kaspa-l1-8-ways-to-trade-kas-and-tokens/167</link>
             <description>Summary unavailable at this time.</description>
             <guid isPermaLink="true">https://kas-smiths.org/t/swaps-on-kaspa-l1-8-ways-to-trade-kas-and-tokens/167</guid>
-            <pubDate>Tue, 08 Dec 2026 05:55:20 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 17:28:24 +0000</pubDate>
         </item>
         <item>
             <title>(Kaspa NFTs) A unique-asset KCC on top of KCC-1/2/23: offering a draft, a reference contract and a live implementation</title>
             <link>https://kas-smiths.org/t/kaspa-nfts-a-unique-asset-kcc-on-top-of-kcc-1-2-23-offering-a-draft-a-reference-contract-and-a-live-implementation/165</link>
             <description>Summary unavailable at this time.</description>
             <guid isPermaLink="true">https://kas-smiths.org/t/kaspa-nfts-a-unique-asset-kcc-on-top-of-kcc-1-2-23-offering-a-draft-a-reference-contract-and-a-live-implementation/165</guid>
-            <pubDate>Tue, 08 Dec 2026 05:55:25 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 17:28:30 +0000</pubDate>
         </item>
         <item>
             <title>A KAS-backed KCC-20 Token</title>
             <link>https://kas-smiths.org/t/a-kas-backed-kcc-20-token/164</link>
             <description>Summary unavailable at this time.</description>
             <guid isPermaLink="true">https://kas-smiths.org/t/a-kas-backed-kcc-20-token/164</guid>
-            <pubDate>Tue, 08 Dec 2026 05:55:31 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 17:28:35 +0000</pubDate>
         </item>
         <item>
             <title>Proof-gated covenant ownership of KCC20 state: worked profile + TN10 receipts</title>
